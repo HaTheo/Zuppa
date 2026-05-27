@@ -1,0 +1,7 @@
+.zig-cache/
+zig-out/
+*.wasm
+*.wasm.o
+.DS_Store
+node_modules/
+dist/

@@ -1,0 +1,32 @@
+{
+  "name": "zuppa",
+  "version": "0.1.0",
+  "description": "HTML5 parser written in Zig, compiled to WebAssembly. 100% html5lib-tests parity.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/",
+    "zuppa.wasm"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "html",
+    "parser",
+    "html5",
+    "wasm",
+    "webassembly",
+    "zig"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HaTheo/Zuppa.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
